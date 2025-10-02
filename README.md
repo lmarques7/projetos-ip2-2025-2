@@ -1,9 +1,4 @@
 # [2025.2] Projetos IP2
-Repositório de requisitos de projetos para serem desenvolvidos na disciplina de Introdução à Programação 2
-
-
-# Projetos de POO com Java
-
 Este repositório contém 6 projetos completos da disciplina de **Introdução à Programação 2**, cada um com descrição detalhada, requisitos funcionais e possíveis APIs/bibliotecas a serem usadas.  
 
 ## Índice
