@@ -3,12 +3,12 @@ Este repositório contém 6 projetos completos da disciplina de **Introdução �
 
 ## Índice
 
-- [Sistema de Gestão de Restaurante e Pedidos](restaurantes-pedidos.md)  
-- [Sistema de Locação de Equipamentos Esportivos](locacao-equip-esport.md)  
-- [Sistema de Gestão de Frota de Veículos de Entrega](veiculos-entrega-rotas.md)  
-- [Sistema de Gestão de Treinos e Corridas](treinos-corridas.md)  
-- [Sistema de Gestão de Eventos Acadêmicos](eventos-academicos.md)  
-- [Sistema de Clínica Odontológica](clinica-odontologica.md)  
+1) [Sistema de Gestão de Restaurante e Pedidos](restaurantes-pedidos.md)  
+2) [Sistema de Locação de Equipamentos Esportivos](locacao-equip-esport.md)  
+3) [Sistema de Gestão de Frota de Veículos de Entrega](veiculos-entrega-rotas.md)  
+4) [Sistema de Gestão de Treinos e Corridas](treinos-corridas.md)  
+5) [Sistema de Gestão de Eventos Acadêmicos](eventos-academicos.md)  
+6) [Sistema de Clínica Odontológica](clinica-odontologica.md)  
 
 ---
 
